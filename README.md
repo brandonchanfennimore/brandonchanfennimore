@@ -4,14 +4,14 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=20&pause=1100&color=C59BFF&center=true&vCenter=true&width=850&height=70&lines=Hi!+I'm+brandonchanfennimore+%F0%9F%91%8B" width="100%" alt="Animated introduction with four rotating messages" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=20&pause=1100&color=C59BFF&center=true&vCenter=true&width=850&height=70&lines=Hi!+I'm+Brandon+%F0%9F%91%8B;CS+%40+Hunter+College,+Math+minor;I+build+tools+people+actually+use;Open+to+Summer+2027+SWE+internships" width="100%" alt="Animated introduction with four rotating messages" />
 
 <br/>
 
-<a href="https://x.com/your-handle"><img src="https://img.shields.io/badge/X-07050C?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://linkedin.com/in/brandonchanfennimore"><img src="https://img.shields.io/badge/LinkedIn-07050C?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/brandonchanfennimore"><img src="https://img.shields.io/badge/GitHub-A66CCD?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://heyyappa.com"><img src="https://img.shields.io/badge/Yappa-C59BFF?style=for-the-badge&logoColor=07050C" alt="Yappa" /></a>
-<a href="https://junohauz.xyz"><img src="https://img.shields.io/badge/Junohauz-07050C?style=for-the-badge&logoColor=white" alt="Junohauz" /></a>
+<a href="https://cookbookclub.nyc"><img src="https://img.shields.io/badge/CookBook_Club-C59BFF?style=for-the-badge&logoColor=07050C" alt="CookBook Club" /></a>
+<a href="https://handmetheearth.wiki"><img src="https://img.shields.io/badge/Hand_Me_The_Earth-07050C?style=for-the-badge&logoColor=white" alt="Hand Me The Earth" /></a>
 
 <br/><br/>
 
@@ -24,30 +24,32 @@
 ## 01. whoami
 
 ```typescript
-const Brandon Chan Fennimore = {
+const brandon = {
   github: "@brandonchanfennimore",
-  role: "✏️ your role",
-  aka: "Mewtwo, Tech Angel, Famous Baddie, Emily",
-  currently: "✏️ your currently",
+  role: "CS student @ Hunter College (Math minor), class of 2028",
+  based: "New York City",
+  currently: "Building Plugin Scout and maintaining cookbookclub.nyc",
+  lookingFor: "Summer 2027 software engineering internships",
   interests: [
-    "Consumer Technology",
-    "AI & Creative Technology",
-    "3D Wearable Fashion",
-    "Onchain Products",
-    "Neurotechnology"
+    "Tools that remove repetitive work",
+    "3D and interactive web",
+    "Apple platforms and widgets",
+    "Graphic design",
+    "PC building and mechanical keyboards"
   ],
-  languages: ["TypeScript", "JavaScript", "Move", "ATC Radio English"],
-  philosophy: "Make useful things, then make them fun and fundable."
+  code: ["Python", "JavaScript", "Swift", "C++", "Java", "SQL"],
+  speaks: ["English", "American Sign Language", "日本語 (learning)"],
+  philosophy: "If I do something twice, I build a tool for it."
 };
 ```
 
-<em>✏️ A sentence about you and what you do.</em>
+<em>I'm a Computer Science major at Hunter College in New York, graduating in May 2028.</em>
 
-<em>✏️ A sentence about you and what you do.</em>
+<em>Most of what I build starts with a real problem around me: a repetitive form at work, a club that needed a home online, or a hackathon challenge from NASA.</em>
 
-<em>✏️ A sentence about you and what you do.</em>
+<em>I like taking a project from idea to something live that people use every day.</em>
 
-> nobody owns a fox.
+> ship it, then make it better.
 
 ---
 
@@ -55,21 +57,21 @@ const Brandon Chan Fennimore = {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,js,html,css,bash,git,github,vscode&perline=8&theme=dark" alt="Development tools" />
+<img src="https://skillicons.dev/icons?i=py,js,swift,cpp,java,html,css,react,threejs,supabase,postgres,cloudflare,git,github,vscode,linux,figma&perline=9&theme=dark" alt="Development tools" />
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/TypeScript-07050C?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Python-07050C?style=flat-square&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/JavaScript-A66CCD?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Move-C59BFF?style=flat-square&logoColor=07050C" alt="Move" />
-<img src="https://img.shields.io/badge/HTML-07050C?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
-<img src="https://img.shields.io/badge/CSS-A66CCD?style=flat-square&logo=css&logoColor=white" alt="CSS" />
-<img src="https://img.shields.io/badge/Shell-C59BFF?style=flat-square&logo=gnubash&logoColor=07050C" alt="Shell" />
-<img src="https://img.shields.io/badge/SQL-07050C?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/Swift-C59BFF?style=flat-square&logo=swift&logoColor=07050C" alt="Swift" />
+<img src="https://img.shields.io/badge/React-07050C?style=flat-square&logo=react&logoColor=white" alt="React" />
+<img src="https://img.shields.io/badge/Three.js-A66CCD?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
+<img src="https://img.shields.io/badge/Supabase-C59BFF?style=flat-square&logo=supabase&logoColor=07050C" alt="Supabase" />
+<img src="https://img.shields.io/badge/PostgreSQL-07050C?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 
 <br/><br/>
 
-<em>✏️ The tools you reach for, in a sentence.</em>
+<em>React and Supabase for web apps, Three.js for 3D, Swift for Apple apps, and Python for data and scripts.</em>
 
 </div>
 
@@ -81,30 +83,26 @@ const Brandon Chan Fennimore = {
 <tr>
 <td width="50%" valign="top">
 
-### claude-cursor-tips-for-creatives
+### hand-me-the-earth
 
-<em>✏️ Say this in your own words.</em>
+<em>A 3D globe you control with hand gestures through your webcam, built with a team of 4 at the NASA Space Apps Challenge.</em>
 
-No terminal required.
+<em>I built the hand tracking (6 one-hand gestures with MediaPipe), the 3D Earth in Three.js, and a Python pipeline that pulls satellite radar images for 117 events from NASA's catalog.</em>
 
-<em>✏️ Say this in your own words.</em>
-
-<a href="https://github.com/brandonchanfennimore?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_REPO-07050C?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://handmetheearth.wiki">
+<img src="https://img.shields.io/badge/VISIT_SITE-07050C?style=for-the-badge&logo=googleearth&logoColor=white" />
 </a>
 
 </td>
 <td width="50%" valign="top">
 
-### token-slayer
+### cookbookclub.nyc
 
-<em>✏️ Say this in your own words.</em>
+<em>The website for my college food club: a restaurant map, a shared recipe book, and a photo board of club outings.</em>
 
-<em>✏️ Say this in your own words.</em>
+<em>Built with React, Leaflet and Supabase, with accounts, likes, saves, a notification bell, and row-level security so members can only edit their own posts.</em>
 
-<em>✏️ Say this in your own words.</em>
-
-<a href="https://github.com/brandonchanfennimore?tab=repositories">
+<a href="https://github.com/huntercookbookclub/Hunter.cbc">
 <img src="https://img.shields.io/badge/EXPLORE_REPO-A66CCD?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
@@ -113,30 +111,26 @@ No terminal required.
 <tr>
 <td width="50%" valign="top">
 
-### qonnek
+### dayprogress
 
-<em>✏️ Say this in your own words.</em>
+<em>An iOS and macOS widget app in Swift that shows how much of your day has passed, refreshing every minute.</em>
 
-<em>✏️ Say this in your own words.</em>
+<em>6 widget layouts for the home screen and lock screen, with settings shared between the app and its widgets.</em>
 
-<em>✏️ Say this in your own words.</em>
-
-<a href="https://github.com/brandonchanfennimore?tab=repositories">
+<a href="https://github.com/brandonchanfennimore/DayProgress">
 <img src="https://img.shields.io/badge/EXPLORE_REPO-A66CCD?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </td>
 <td width="50%" valign="top">
 
-### STTH-buildathon
+### thornwood
 
-<em>✏️ What you built and why it matters.</em>
+<em>A browser strategy board game for 2 to 4 players, with 4 factions that each play by their own rules.</em>
 
-<em>✏️ What you built and why it matters.</em>
+<em>AI opponents on 3 difficulty levels, plus real-time online multiplayer with Firebase: share a 4-letter code and play.</em>
 
-<em>✏️ What you built and why it matters.</em>
-
-<a href="https://github.com/brandonchanfennimore?tab=repositories">
+<a href="https://github.com/brandonchanfennimore/thornwood">
 <img src="https://img.shields.io/badge/EXPLORE_REPO-07050C?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
@@ -145,21 +139,39 @@ No terminal required.
 </table>
 
 <details>
-<summary><b><em>✏️ What you built and why it matters.</em></b></summary>
+<summary><b><em>More projects, including tools I built for work</em></b></summary>
 
 <br/>
 
-**willow**
+**overtime-tracker**
 
-<em>✏️ What you built and why it matters.</em>
+<em>A weekly hours tracker where staff mark shifts on a drag-to-select grid and admins export the whole team's hours to Excel.</em>
 
-[Explore repository](https://github.com/brandonchanfennimore?tab=repositories)
+[Explore repository](https://github.com/brandonchanfennimore/overtime-tracker)
 
-**Wal-site**
+**Autofiller-Extension**
 
-<em>✏️ What you built and why it matters.</em>
+<em>A Chrome extension that adds a one-click FILL button to a repetitive work form. Together with my other work tools, it's used by 6 coordinators every week.</em>
 
-[Explore repository](https://github.com/brandonchanfennimore?tab=repositories)
+[Explore repository](https://github.com/brandonchanfennimore/Autofiller-Extension)
+
+**Lil-Sprite**
+
+<em>An animated desktop pet for macOS that walks across your screen, built with SwiftUI and AppKit.</em>
+
+[Explore repository](https://github.com/brandonchanfennimore/Lil-Sprite)
+
+**ToBeRead**
+
+<em>A Python command-line app for tracking books, anime and TV, with filtering and duplicate checks.</em>
+
+[Explore repository](https://github.com/brandonchanfennimore/ToBeRead)
+
+**Restock-Bot**
+
+<em>A Python bot that checks online retailers and sends Discord alerts when a product comes back in stock.</em>
+
+[Explore repository](https://github.com/brandonchanfennimore/Restock-Bot)
 
 </details>
 
@@ -169,18 +181,18 @@ No terminal required.
 
 <div align="center">
 
-### YAPPA
+### PLUGIN SCOUT
 
-<em>✏️ Say this in your own words.</em>
+<em>A Claude Code plugin that suggests plugins while you work, by showing a banner when one could help with what you're doing.</em>
 
-<em>✏️ Say this in your own words.</em>
+<em>It's part of my own plugin marketplace, brandonchanfennimore.</em>
 
 <img src="https://img.shields.io/badge/STATUS-BUILDING-A66CCD?style=for-the-badge&labelColor=07050C" alt="Building" />
 
 <br/><br/>
 
-<a href="https://heyyappa.com">
-<img src="https://img.shields.io/badge/MEET_YAPPA-C59BFF?style=for-the-badge&logoColor=07050C" alt="Yappa website" />
+<a href="https://github.com/brandonchanfennimore?tab=repositories">
+<img src="https://img.shields.io/badge/SEE_MY_REPOS-C59BFF?style=for-the-badge&logo=github&logoColor=07050C" alt="Repositories" />
 </a>
 
 </div>
@@ -193,7 +205,7 @@ No terminal required.
 
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=brandonchanfennimore"><picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=brandonchanfennimore&theme=github-dark&mode=dark" />
-  <img src="https://www.gitskins.com/api/section/stats?username=brandonchanfennimore&theme=github-dark&mode=dark" width="49%" alt="Mewtu GitHub statistics" />
+  <img src="https://www.gitskins.com/api/section/stats?username=brandonchanfennimore&theme=github-dark&mode=dark" width="49%" alt="Brandon's GitHub statistics" />
 </picture></a>
 
 <picture>
@@ -203,12 +215,12 @@ No terminal required.
 
 <br/><br/>
 
-<h3>MEWTU CONTRIBUTION TRAIL</h3>
+<h3>CONTRIBUTION TRAIL</h3>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=brandonchanfennimore&theme=github-dark&mode=dark" />
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=brandonchanfennimore&theme=github-dark&mode=dark" />
-  <img alt="Baddie GitHub contribution snake" src="https://www.gitskins.com/api/section/heatmap?username=brandonchanfennimore&theme=github-dark&mode=dark" width="100%" />
+  <img alt="Brandon's GitHub contribution heatmap" src="https://www.gitskins.com/api/section/heatmap?username=brandonchanfennimore&theme=github-dark&mode=dark" width="100%" />
 </picture>
 
 <br/><br/>
@@ -224,28 +236,26 @@ No terminal required.
 
 ## 06. beyond github
 
-<em>✏️ Say this in your own words.</em>
+<em>At work, I'm a Compliance Coordinator at a Bronx wellness organization, where I built 3 tools that automate the repetitive parts of our job.</em>
 
-<em>✏️ Say this in your own words.</em>
+<em>At Hunter, I'm the graphic designer for the student government's External Affairs Committee, and I've designed 20+ flyers and merch for campus partners.</em>
 
-<em>✏️ Say this in your own words.</em>
+<em>I also run social media for the CookBook Club, and I build and maintain its website.</em>
 
-<em>✏️ Say this in your own words.</em>
+<em>I'm a native ASL signer and I'm learning Japanese.</em>
 
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
+<em>Off the keyboard: anime, gaming, video editing in DaVinci Resolve, and building PCs and mechanical keyboards.</em>
 
 <div align="center">
 
-<a href="https://heyyappa.com">
-<img src="https://img.shields.io/badge/YAPPA-07050C?style=for-the-badge" />
+<a href="https://cookbookclub.nyc">
+<img src="https://img.shields.io/badge/COOKBOOK_CLUB-07050C?style=for-the-badge" />
 </a>
-<a href="https://junohauz.xyz">
-<img src="https://img.shields.io/badge/JUNOHAUZ-A66CCD?style=for-the-badge" />
+<a href="https://handmetheearth.wiki">
+<img src="https://img.shields.io/badge/HAND_ME_THE_EARTH-A66CCD?style=for-the-badge" />
 </a>
-<a href="https://luma.com/user/mews">
-<img src="https://img.shields.io/badge/EVENTS-C59BFF?style=for-the-badge" />
+<a href="https://linkedin.com/in/brandonchanfennimore">
+<img src="https://img.shields.io/badge/LINKEDIN-C59BFF?style=for-the-badge" />
 </a>
 
 </div>
@@ -256,8 +266,8 @@ No terminal required.
 
 ## 07. let's make something useful
 
-<em>✏️ Say this in your own words.</em>
-<em>✏️ Say this in your own words.</em>
+<em>I'm looking for Summer 2027 software engineering internships in NYC.</em>
+<em>If you're working on something people actually use, I'd love to hear about it.</em>
 
 <br/>
 
@@ -265,13 +275,13 @@ No terminal required.
 
 <br/>
 
-<a href="https://github.com/brandonchanfennimore">GitHub</a> · <a href="https://x.com/your-handle">X</a>
+<a href="https://github.com/brandonchanfennimore">GitHub</a> · <a href="https://linkedin.com/in/brandonchanfennimore">LinkedIn</a> · <a href="mailto:brandon.chanfennimore03@gmail.com">Email</a>
 
 <br/><br/>
 
-<em>✏️ Say this in your own words.</em>
+<em>Thanks for stopping by.</em>
 
-<sub><em>✏️ Say this in your own words.</em> <!----> </sub>
+<sub><em>Made in New York.</em> <!----> </sub>
 
 <br/><br/>
 
