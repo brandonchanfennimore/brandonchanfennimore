@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=20&pause=1100&color=C59BFF&center=true&vCenter=true&width=850&height=70&lines=Hi!+I'm+Brandon+%F0%9F%91%8B;CS+%40+Hunter+College,+Math+minor;I+build+tools+people+actually+use;Open+to+Summer+2027+SWE+internships" width="100%" alt="Animated introduction with four rotating messages" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=20&pause=1100&color=C59BFF&center=true&vCenter=true&width=850&height=70&lines=Hi!+I'm+Brandon+%F0%9F%91%8B;CS+%40+Hunter+College,+Math+minor;I+build+tools+people+actually+use;Incoming+intern+%40+IBM" width="100%" alt="Animated introduction with four rotating messages" />
 
 <br/>
 
@@ -29,8 +29,9 @@ const brandon = {
   role: "CS student @ Hunter College (Math minor), class of 2028",
   based: "New York City",
   currently: "Building Plugin Scout and maintaining cookbookclub.nyc",
-  lookingFor: "Summer 2027 software engineering internships",
+  next: "Incoming intern @ IBM",
   interests: [
+    "Rock climbing",
     "Tools that remove repetitive work",
     "3D and interactive web",
     "Apple platforms and widgets",
@@ -39,13 +40,13 @@ const brandon = {
   ],
   code: ["Python", "JavaScript", "Swift", "C++", "Java", "SQL"],
   speaks: ["English", "American Sign Language", "日本語 (learning)"],
-  philosophy: "If I do something twice, I build a tool for it."
+  philosophy: "If you want change in your life, then change."
 };
 ```
 
 <em>I'm a Computer Science major at Hunter College in New York, graduating in May 2028.</em>
 
-<em>Most of what I build starts with a real problem around me: a repetitive form at work, a club that needed a home online, or a hackathon challenge from NASA.</em>
+<em>Most of what I build starts with a real problem around me: a repetitive form, a club that needed a home online, or a hackathon challenge from NASA.</em>
 
 <em>I like taking a project from idea to something live that people use every day.</em>
 
@@ -139,7 +140,7 @@ const brandon = {
 </table>
 
 <details>
-<summary><b><em>More projects, including tools I built for work</em></b></summary>
+<summary><b><em>More projects</em></b></summary>
 
 <br/>
 
@@ -151,7 +152,7 @@ const brandon = {
 
 **Autofiller-Extension**
 
-<em>A Chrome extension that adds a one-click FILL button to a repetitive work form. Together with my other work tools, it's used by 6 coordinators every week.</em>
+<em>A Chrome extension that adds a one-click FILL button to a repetitive web form, filling dropdowns, text boxes and dates at once.</em>
 
 [Explore repository](https://github.com/brandonchanfennimore/Autofiller-Extension)
 
@@ -236,15 +237,13 @@ const brandon = {
 
 ## 06. beyond github
 
-<em>At work, I'm a Compliance Coordinator at a Bronx wellness organization, where I built 3 tools that automate the repetitive parts of our job.</em>
-
 <em>At Hunter, I'm the graphic designer for the student government's External Affairs Committee, and I've designed 20+ flyers and merch for campus partners.</em>
 
 <em>I also run social media for the CookBook Club, and I build and maintain its website.</em>
 
 <em>I'm a native ASL signer and I'm learning Japanese.</em>
 
-<em>Off the keyboard: anime, gaming, video editing in DaVinci Resolve, and building PCs and mechanical keyboards.</em>
+<em>Off the keyboard: rock climbing, anime, gaming, video editing in DaVinci Resolve, and building PCs and mechanical keyboards.</em>
 
 <div align="center">
 
@@ -266,7 +265,7 @@ const brandon = {
 
 ## 07. let's make something useful
 
-<em>I'm looking for Summer 2027 software engineering internships in NYC.</em>
+<em>I'm an incoming intern at IBM.</em>
 <em>If you're working on something people actually use, I'd love to hear about it.</em>
 
 <br/>
