@@ -28,7 +28,7 @@ const brandon = {
   github: "@brandonchanfennimore",
   role: "CS student @ Hunter College (Math minor), class of 2028",
   based: "New York City",
-  currently: "Building Plugin Scout and maintaining cookbookclub.nyc",
+  currently: "Building DayProgress and maintaining cookbookclub.nyc",
   next: "Incoming intern @ IBM",
   interests: [
     "Rock climbing",
@@ -182,18 +182,18 @@ const brandon = {
 
 <div align="center">
 
-### PLUGIN SCOUT
+### DAYPROGRESS
 
-<em>A Claude Code plugin that suggests plugins while you work, by showing a banner when one could help with what you're doing.</em>
+<em>An iOS and macOS widget app in Swift that shows how much of your day has passed, refreshing every minute.</em>
 
-<em>It's part of my own plugin marketplace, brandonchanfennimore.</em>
+<em>6 widget layouts for the home screen and lock screen, with settings shared between the app and its widgets.</em>
 
 <img src="https://img.shields.io/badge/STATUS-BUILDING-A66CCD?style=for-the-badge&labelColor=07050C" alt="Building" />
 
 <br/><br/>
 
-<a href="https://github.com/brandonchanfennimore?tab=repositories">
-<img src="https://img.shields.io/badge/SEE_MY_REPOS-C59BFF?style=for-the-badge&logo=github&logoColor=07050C" alt="Repositories" />
+<a href="https://github.com/brandonchanfennimore/DayProgress">
+<img src="https://img.shields.io/badge/EXPLORE_REPO-C59BFF?style=for-the-badge&logo=github&logoColor=07050C" alt="DayProgress repository" />
 </a>
 
 </div>
